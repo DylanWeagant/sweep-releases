@@ -15,7 +15,7 @@ Choose the file ending in `x64-setup.exe`. The other two files are for the updat
 3. Compare the first hash with the release checksum and the second with the certificate fingerprint below. If either differs, the signature is missing, or Windows reports a hash mismatch, do not run the file.
 
 ```powershell
-$file = '.\Sweep_0.4.4_x64-setup.exe'
+$file = '.\Sweep_0.4.5_x64-setup.exe'
 (Get-FileHash -Algorithm SHA256 -LiteralPath $file).Hash
 $signature = Get-AuthenticodeSignature -LiteralPath $file
 $signature.Status
@@ -30,7 +30,7 @@ try {
 }
 ```
 
-The publisher is **Sweep Local**. Its SHA-256 certificate fingerprint for v0.4.4 is
+The publisher is **Sweep Local**. Its SHA-256 certificate fingerprint for v0.4.4 and v0.4.5 is
 
 `0BCC7709DE31161756CAC35648815F36D0DCB0B4E77F598284051A724B9EAB50`
 
